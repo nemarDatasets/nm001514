@@ -1,0 +1,12 @@
+{
+  "TaskName": "motor",
+  "SamplingFrequency": 50.0,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1474.06,
+  "RecordingType": "continuous",
+  "TaskDescription": "Hand motor tasks (simple and complex) performed with the left and right hand; see the associated paper for the protocol.",
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "Brite 24"
+}

@@ -1,0 +1,34 @@
+{
+  "Name": "Left-handers activate more bilaterally than right-handers during a simple motor task: a cross-sectional fNIRS study",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Bonnal, Julien"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.17308191",
+    "https://zenodo.org/doi/10.5281/zenodo.17308190",
+    "https://doi.org/10.1016/j.neuroimage.2025.121578"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "ef4cd3353d",
+      "CodeURL": "https://github.com/nemarDatasets/nm000709/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.17308190",
+      "DOI": "10.5281/zenodo.17308191",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121578).",
+  "EthicsApprovals": [
+    "This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030–41)"
+  ],
+  "Version": "1.0.0"
+}
