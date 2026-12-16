@@ -76,14 +76,11 @@ Bonnal, Julien. "Left-handers activate more bilaterally than right-handers durin
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 30 outlier recordings.
 
 ## Paper and verification
 
 - Paper: Julien Bonnal (first author) (2025). Handedness and task demands modulate motor cortex lateralization: A cross-sectional fNIRS study. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121578
 - Association with this dataset: confirmed (data statement: raw and processed data openly available on Zenodo 10.5281/zenodo.17308191 / deposit ReferencesAndLinks doi:10.5281/zenodo.17308191 and doi:10.10 [...]; N: 50 analysed (25 right-handed, 25 left-handed); 9 more recruited and excluded for signal quality / deposit 49 sub-* folders (RH 25, LH 24); README: one left-h [...]; task: hand motor tasks (distal open/close at 0.5 Hz and nine-hole-peg manipulation), each hand, block design / deposit TaskName motor, 49 recordings; device: Artinis Brite 24, 760/850 nm, 10 Hz, 10 sources x 8 detectors, 24 channels at 3 cm / deposit 10 src, 8 det, 24 pairs, 757/842 nominal, 50 Hz; authors: Bonnal J. et al. (NeuroImage 2025) / deposit Authors: Bonnal, Julien).
-- Checked against this deposit at commit b358df242512 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
 - Agrees (4): placement.n_sources (10); placement.n_detectors (8); placement.n_channels (24); placement.digitized (yes).
 - Filled in from the paper (3): Manufacturer = Artinis in *_nirs.json (49 files) (doi:10.1016/j.neuroimage.2025.121578, fNIRS data acquisition, paragraph 40); ManufacturersModelName = Brite 24 in *_nirs.json (49 files) (doi:10.1016/j.neuroimage.2025.121578, fNIRS data acquisition, paragraph 40); EthicsApprovals = This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030–41) in dataset_description.json (doi:10.1016/j.neuroimage.2025.121578, Participants and ethical statement, paragraph 37).
