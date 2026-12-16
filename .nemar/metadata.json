@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left-handers activate more bilaterally than right-handers during a simple motor task: a cross-sectional fNIRS study",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings of motor cortex activity in left- and right-handed adults performing simple and complex hand motor tasks. The dataset supports analysis of hemodynamic lateralization and shows that left-handers activate more bilaterally than right-handers during a simple motor task. Data are provided in BIDS-NIRS format (SNIRF) for 49 participants.",
-  "methods_description": "Recordings were acquired with an Artinis Brite 24 system (10 sources, 8 detectors, 24 channels, two wavelengths) during block-design hand motor tasks (distal open/close and nine-hole-peg manipulation) with each hand. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of motor cortex activity from left- and right-handed adults performing simple and complex hand motor tasks. It supports a cross-sectional comparison of hemodynamic lateralization between handedness groups. The data are a BIDS-NIRS (SNIRF) conversion of a public Zenodo release and comprise 49 participants recorded with an Artinis Brite 24 system.",
+  "methods_description": "fNIRS was recorded with an Artinis Brite 24 device (10 sources, 8 detectors, 24 channels, two wavelengths) during block-design hand motor tasks performed with each hand. Original Homer .nirs files were converted to SNIRF 1.1 and BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,7 +80,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "88bac9763ed75589b3f3e9604ff5187fe3dbddea8953207491297f7499754378"
+  "source_hash": "24bec3e242b94d482cd5776d2fc81233c7c6a995c0f1a4df1d62ecb61638bea6"
 }
