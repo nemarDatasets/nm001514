@@ -1,5 +1,12 @@
 {
-  "Name": "NeuralReport QC: Left-handers activate more bilaterally than right-handers during a simple motor task: a cross-sectional fNIRS study",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "derivative"
+  "Name": "NeuralReport Quality Control & Feasibility Report",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
 }
