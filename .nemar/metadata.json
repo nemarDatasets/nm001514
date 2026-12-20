@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left-handers activate more bilaterally than right-handers during a simple motor task: a cross-sectional fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 49 healthy young adults, left- and right-handed, performing simple and complex hand motor tasks. It was collected to study lateralization of motor cortex hemodynamic activity as a function of handedness and task demands. Data are provided in BIDS-NIRS (SNIRF) format, converted from a public Zenodo release.",
-  "methods_description": "Recordings were acquired with an Artinis Brite 24 system (10 sources, 8 detectors, 24 channels at 3 cm separation) over bilateral sensorimotor and premotor cortex, using a block design with distal open/close and nine-hole-peg tasks performed with each hand. Raw continuous-wave intensity data were converted from Homer .nirs files to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of motor cortex activity in 25 right-handed and 24 left-handed adults performing simple (distal open/close) and complex (nine-hole peg) hand motor tasks with each hand. It supports investigation of hemodynamic lateralization differences between left- and right-handers. Data were acquired with an Artinis Brite 24 system and are provided in BIDS-NIRS format as SNIRF files.",
+  "methods_description": "Recordings were acquired with an Artinis Brite 24 fNIRS system (10 sources, 8 detectors, 24 channels, two wavelengths of about 757 and 842 nm) during block-design hand motor tasks performed with each hand. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,10 +29,10 @@
       "term": "motor cortex"
     },
     {
-      "term": "hemispheric lateralization"
+      "term": "lateralization"
     },
     {
-      "term": "motor task"
+      "term": "hand motor task"
     },
     {
       "term": "Functional Laterality",
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "01753c3fa7db1ac2d4901023bb8533e82b953713937a30b5a50dac4bd1d5ffef"
+  "source_hash": "0dea3592ab7cf7f81bcaeadc76682fd7838a54ce1717c4219f535bc141001ec7"
 }
