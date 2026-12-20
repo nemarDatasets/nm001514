@@ -13,15 +13,14 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "ef4cd3353d",
-      "CodeURL": "https://github.com/nemarDatasets/nm000709/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.17308190",
+      "URL": "https://zenodo.org/records/17308191",
       "DOI": "10.5281/zenodo.17308191",
       "Version": "1"
     }
@@ -30,5 +29,5 @@
   "EthicsApprovals": [
     "This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030\u201341)"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

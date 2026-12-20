@@ -71,12 +71,6 @@ Bonnal, Julien. "Left-handers activate more bilaterally than right-handers durin
 - trial_type is the source Homer CondNames label (D, G, L, R, W); the release text does not define the codes, see the associated paper.
 - Condition labels found by the census: D; G; L; R; W.
 
-## Known gaps
-
-
-## Source data, code and quality checks (version 1.0.2)
-
-
 ## Paper and verification
 
 - Paper: Julien Bonnal (first author) (2025). Handedness and task demands modulate motor cortex lateralization: A cross-sectional fNIRS study. NeuroImage. https://doi.org/10.1016/j.neuroimage.2025.121578
@@ -84,7 +78,7 @@ Bonnal, Julien. "Left-handers activate more bilaterally than right-handers durin
 - No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
 - Agrees (4): placement.n_sources (10); placement.n_detectors (8); placement.n_channels (24); placement.digitized (yes).
 - Filled in from the paper (3): Manufacturer = Artinis in *_nirs.json (49 files) (doi:10.1016/j.neuroimage.2025.121578, fNIRS data acquisition, paragraph 40); ManufacturersModelName = Brite 24 in *_nirs.json (49 files) (doi:10.1016/j.neuroimage.2025.121578, fNIRS data acquisition, paragraph 40); EthicsApprovals = This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030–41) in dataset_description.json (doi:10.1016/j.neuroimage.2025.121578, Participants and ethical statement, paragraph 37).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): placement.sd_distance_mm (30); placement.holder (fNIRS cap (medium and large sizes, chosen by head circumference)); placement.regions (sensorimotor cortex (bilateral), premotor cortex (bilateral)); placement.digitizer (Polhemus FASTRAK); participants.age_mean (right_handed: 21.9; left_handed: 23.6); participants.age_sd (right_handed: 1.5; left_handed: 5.3); participants.age_unit (years); participants.population (adults (healthy young right- and left-handers)).
+- Stated by the paper, not in the BIDS metadata of this deposit (not written into data or participant files) (8): placement.sd_distance_mm (30); placement.holder (fNIRS cap (medium and large sizes, chosen by head circumference)); placement.regions (sensorimotor cortex (bilateral), premotor cortex (bilateral)); placement.digitizer (Polhemus FASTRAK); participants.age_mean (right_handed: 21.9; left_handed: 23.6); participants.age_sd (right_handed: 1.5; left_handed: 5.3); participants.age_unit (years); participants.population (adults (healthy young right- and left-handers)).
 - Disagrees (3): device.wavelengths_nm: deposit 757, 842, paper 760, 850; device.sampling_rate_hz: deposit 50, paper 10; participants.n: deposit 49, paper 50. The data were kept; see Known issues.
 - Ethics (paper): "This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030–41)" (doi:10.1016/j.neuroimage.2025.121578, Participants and ethical statement, paragraph 37); consent: "Full written consent was obtained from all participants in accordance with the Declaration of Helsinki.".
 
@@ -96,3 +90,5 @@ Bonnal, Julien. "Left-handers activate more bilaterally than right-handers durin
 - Signal scale (OmniNIRS deposit check, 2026-11-12): converted to haemoglobin with the stored source-detector distance (30 mm; MNE-Python 1.13: optical_density, then beer_lambert_law with ppf 6; 0.01 Hz high-pass), the median per-channel HbO SD is 14.8 µM over 40 of 49 recordings (12.5-16.9 µM, 10th-90th percentile), larger than in most fNIRS datasets of this collection (0.05-5 µM). The data type (raw CW light intensity), the distances and their unit are those of the converted source files, so no unit was changed; the values are kept as released.
 
 ## Source files not included in this release
+
+Analysis scripts, processed outputs, and non-fNIRS auxiliary files from the upstream Zenodo release (https://zenodo.org/records/17308191, DOI 10.5281/zenodo.17308191) are not bundled in this BIDS-NIRS deposit; only the 49 raw continuous-wave fNIRS recordings, BIDS metadata/events, and automated QC summaries under `derivatives/neuralreport/` are included.
