@@ -35,6 +35,31 @@ Bonnal, Julien. "Left-handers activate more bilaterally than right-handers durin
 ## At a glance
 
 - 49 participant(s); 49 SNIRF recording(s); task(s): motor; device (sidecar): Artinis Brite 24; sampling 50.0 Hz (conversion is preserving BIDS structure; details in Conversion below).
+- 48 channels per recording (24 source-detector pairs x 2 wavelengths: 757 nm and 842 nm).
+
+## Directory layout
+
+```
+.
+├── README
+├── CHANGES
+├── LICENSE
+├── dataset_description.json
+├── participants.tsv              (49 rows: sub-D* = RH, sub-G* = LH)
+├── participants.json
+├── task-motor_events.json
+├── sub-D01/ … sub-D30/           (25 right-handed participants; 5 IDs absent from this copy)
+├── sub-G01/ … sub-G28/           (24 left-handed participants; 4 IDs absent from this copy)
+│   └── nirs/
+│       ├── sub-XX_task-motor_nirs.snirf
+│       ├── sub-XX_task-motor_nirs.json
+│       ├── sub-XX_task-motor_channels.tsv
+│       ├── sub-XX_task-motor_events.tsv
+│       ├── sub-XX_optodes.tsv
+│       └── sub-XX_coordsystem.json
+└── derivatives/
+    └── neuralreport/             (automated QC summaries, see its README.md)
+```
 
 ## Contents of this copy
 

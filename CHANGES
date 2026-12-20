@@ -1,3 +1,7 @@
+1.0.4	2026-12-20
+  - README: stated 48 channels per recording (24 source-detector pairs x 2 wavelengths) and added an accurate Directory layout section matching the files on disk.
+  - Version bumped to 1.0.4 in dataset_description.json.
+
 1.0.3	2026-12-20
   - Removed private nm000709 CodeURL from GeneratedBy and aligned SourceDatasets URL/DOI to Zenodo record 17308191 (v1).
   - Removed empty README headings, filled Source files not included section, removed absent MATCH.md reference, and wrote official CC-BY-4.0 LICENSE.
