@@ -27,7 +27,8 @@
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuroimage.2025.121578).",
   "EthicsApprovals": [
-    "This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030\u201341)"
+    "This study was approved by the Institutional Review Board CPP EST IV on 6th April 2022 (no. 2021-A03030–41)"
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.4",
+  "DatasetDOI": "10.82901/nemar.nm001514"
 }
