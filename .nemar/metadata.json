@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Left-handers activate more bilaterally than right-handers during a simple motor task: a cross-sectional fNIRS study",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of motor cortex activity in 25 right-handed and 24 left-handed adults performing simple (distal open/close) and complex (nine-hole peg) hand motor tasks with each hand. It supports investigation of hemodynamic lateralization differences between left- and right-handers. Data were acquired with an Artinis Brite 24 system and are provided in BIDS-NIRS format as SNIRF files.",
-  "methods_description": "Recordings were acquired with an Artinis Brite 24 fNIRS system (10 sources, 8 detectors, 24 channels, two wavelengths of about 757 and 842 nm) during block-design hand motor tasks performed with each hand. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 49 healthy adults (25 right-handed, 24 left-handed) performing simple and complex hand motor tasks. It was collected to examine how handedness and task demands shape hemodynamic lateralization over the motor cortex. Data are provided in BIDS-NIRS format (SNIRF), converted from a public Zenodo release.",
+  "methods_description": "Recordings were acquired with an Artinis Brite 24 continuous-wave fNIRS system (10 sources, 8 detectors, 24 channels, two wavelengths: 757 and 842 nm nominal). Participants performed block-design hand motor tasks with each hand: distal open/close at 0.5 Hz and a nine-hole-peg manipulation. Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,21 +23,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "handedness"
-    },
-    {
       "term": "motor cortex"
     },
     {
-      "term": "lateralization"
+      "term": "Functional Laterality",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007839"
+    },
+    {
+      "term": "functional lateralization"
     },
     {
       "term": "hand motor task"
     },
     {
-      "term": "Functional Laterality",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007839"
+      "term": "hemodynamics"
     }
   ],
   "related_identifiers": [
@@ -83,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0dea3592ab7cf7f81bcaeadc76682fd7838a54ce1717c4219f535bc141001ec7"
+  "source_hash": "6f9ac142dba20a4e65a08e35580023e7c2c829d9533f84e79085b929266553b5"
 }
